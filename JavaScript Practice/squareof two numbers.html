@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Square of 2 numbers</title>
+</head>
+<body>
+    <script>
+        var num1,num2;
+         function square(){
+            var result;
+            result = (num1 + num2)**2;
+            document.write("Addition of Numbers: (" + num1 + " + " + num2 + ")"+"<sup>2 </sup>"+"=" + result);
+         }
+         num1 = eval(prompt("Num1 Value is: ", ""));
+         num2 = eval(prompt("Num2 Value is: ", ""));
+         square(num1,num2);
+    </script>
+</body>
+</html>

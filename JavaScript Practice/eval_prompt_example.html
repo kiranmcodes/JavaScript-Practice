@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eval_Prompt_Example</title>
+</head>
+
+<body>
+    <script>
+        var n1, n2, temp;
+        n1 = eval(prompt("Enter Number 1 vallue", ""));
+        n2 = eval(prompt("Enter Number 2 vallue", ""));
+        document.write("User Given Values before Swapping Num1: " + n1 + " Num2: " + n2 )
+        console.log("User Given Values before Swapping Num1: " + n1 + " Num2: " + n2 )
+        temp = n1;
+        n1 = n2;
+        n2 = temp;
+        document.write("<br> After Swapping Num1: " + n1 + " Num2: " + n2)
+        console.log("\n After Swapping Num1: " + n1 + " Num2: " + n2)
+
+    </script>
+</body>
+
+</html>

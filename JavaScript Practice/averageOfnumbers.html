@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Average of Three NUmbers </title>
+</head>
+<body>
+    <script>
+        var num1, num2, num3;
+         function average(){
+            var Average;
+            Average = (num1 + num2 + num3)/3;
+            document.write("Average Of Given Numbers : " + num1 + " , "+ num2 + " , " + num3 + " is = " + Average);
+            console.log("Average Of Given Numbers : " + num1 + " , "+ num2 + " , " + num3 + " is = " + Average);
+         }
+         num1 = eval(prompt("Enter First Number: ", ""));
+         num2 = eval(prompt("Enter Second number: ", ""));
+         num3 = eval(prompt("Enter Third NUmber: "))
+         average(num1, num2, num3)
+    </script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Intrest Finder</title>
+</head>
+<body>
+    <script>
+        var p, t, r;
+         function simpleIntrest(){
+            var Simple_Intrest;
+            Simple_Intrest = (p * t * r)/100;
+            document.write("Simple_Intrest for Principle Amout: "+ p + " For the Time periof of : "+ t +" months And at a intrest rate of : " + r + " per 100 is: " + Simple_Intrest);
+         }
+         p = eval(prompt("Enter Princle Amount: ", ""));
+         t = eval(prompt("Enter TimePeriod in Months: ", ""));
+         r = eval(prompt("Enter Intrest Rate per Month: "))
+         simpleIntrest(p,t,r);
+    </script>
+</body>
+</html>

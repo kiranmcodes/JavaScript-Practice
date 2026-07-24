@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Addition Function In JS</title>
+</head>
+<body>
+    <script>
+        var num1,num2;
+         function addNumbers(){
+            var result;
+            result = num1 + num2;
+            document.write("Addition of Numbers: " + num1 + " + " + num2 + "=" + result);
+            console.log("Addition of Numbers: " + num1 + " + " + num2 + "=" + result);
+         }
+         num1 = eval(prompt("Num1 Value is: ", ""));
+         num2 = eval(prompt("Num2 Value is: ", ""));
+         addNumbers(num1,num2);
+    </script>
+</body>
+</html>

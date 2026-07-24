@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Largest Of The 2 Numbers</title>
+</head>
+
+<body>
+    <script>
+        var num1, num2;
+        function largestNumber() {
+            var largest;
+            if (num2 > num1) {
+                largest = num2
+                document.write("2nd Number is Largest<br>");
+                console.log("2nd Number is Largest");
+            } else {
+                largest = num1
+                document.write("First Number is Largest<br>");
+                console.log("First Number is Largest");
+            }
+            document.write("\n Largest of Numbers: " + num1 + " , " + num2 + " is: " + largest);
+            console.log("\n Largest of Numbers: " + num1 + " , " + num2 + " is: " + largest);
+        }
+        num1 = eval(prompt("Num1 Value is: ", ""));
+        num2 = eval(prompt("Num2 Value is: ", ""));
+        largestNumber(num1, num2);
+    </script>
+</body>
+
+</html>
